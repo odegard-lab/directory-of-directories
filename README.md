@@ -114,7 +114,7 @@
 | 080 | Future Tools | <https://www.futuretools.io> |
 | 081 | Toolify | <https://www.toolify.ai> |
 | 082 | EasyWithAI | <https://easywithai.com> |
-| 083 | AI Tool Hunt | <https://www.aitoolhunt.com> |
+| 083 | Altworthy | <https://altworthy.com> |
 | 084 | OpenTools | <https://opentools.ai> |
 | 085 | TopAI Tools | <https://topai.tools> |
 | 086 | Insidr AI | <https://www.insidr.ai/ai-tools> |
